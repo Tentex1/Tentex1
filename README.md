@@ -1,6 +1,6 @@
 <div align="center">
   <h1>🌌 Hi, I'm Duran "Tentex" 👋</h1>
-  <h3>🚀 Software Developer & Open Source Contributor</h3>
+  <h3>🚀 Open Source Contributor</h3>
 
   <p>Welcome to my developer profile! I am a passionate software developer focused on building functional desktop applications and exploring the Android ecosystem. Currently diving deep into C# and modern UI frameworks.</p>
 
