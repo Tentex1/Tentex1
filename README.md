@@ -49,8 +49,19 @@
 
 ### 📊 GitHub Stats & Performance
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=Tentex1&show_icons=true&theme=transparent&title_color=ffffff&text_color=9f9f9f&icon_color=ffffff&border_color=30363d&include_all_commits=true&count_private=true" height="195em"/>
+    </td>
+    <td align="center">
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tentex1&layout=compact&theme=transparent&title_color=ffffff&text_color=9f9f9f&border_color=30363d&hide=html,css" height="195em" />
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tentex1&theme=radical&hide_border=true" alt="GitHub Streak" width="67%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tentex1&theme=radical&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
